@@ -1,0 +1,15 @@
+weights:
+  industry_fit: 20
+  geo_focus: 10
+  rev_min: 10
+  recent_activity: 10
+  named_email: 10
+  site_alive: 10
+size_bands:
+  - {min: 10, max: 50, weight: 15, label: "10-50 emp"}
+  - {min: 51, max: 250, weight: 20, label: "51-250 emp"}
+  - {min: 251, max: 1000, weight: 10, label: "251-1000 emp"}
+rev_min: 1000000
+geo_focus_states: ["CA","TX","NY","FL"]
+industry_icp: ["Software","Information Technology","Professional Services"]
+activity_days_max: 60
